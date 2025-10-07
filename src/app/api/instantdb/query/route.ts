@@ -20,7 +20,7 @@ export async function POST(request: Request) {
   }
 
   const INST_API = process.env.INSTANTDB_RUNTIME_URL || 'https://api.instantdb.com/runtime/query';
-  const APP_ID = process.env.INSTANT_DB_APP_ID || process.env.NEXT_PUBLIC_INSTANT_APP_ID || '59ecc1a6-e369-4bf2-8c5a-bc36f9545f5e';
+  const APP_ID = process.env.INSTANT_DB_APP_ID || process.env.NEXT_PUBLIC_INSTANT_APP_ID ;
 
   try {
     // Try a few candidate upstream URLs in case the runtime endpoint path differs

@@ -1,7 +1,7 @@
 import { init, id, i } from '@instantdb/react';
 
 // Initialize InstantDB with your app ID
-const APP_ID = '59ecc1a6-e369-4bf2-8c5a-bc36f9545f5e';
+const APP_ID = process.env.INSTANT_DB_APP_ID || "";
 
 // Define the schema for our golf scoring app (optional but provides type safety)
 const schema = i.schema({
